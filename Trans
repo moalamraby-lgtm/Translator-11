@@ -1,7 +1,7 @@
 name: Build APK
 on: 
   workflow_dispatch:
-  Bush 
+  bush
 jobs:
   build:
     runs-on: ubuntu-latest
